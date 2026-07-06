@@ -28,7 +28,7 @@ class_name = "BackupTransferRunner"
 
 [[r2_buckets]]
 binding = "ATTACHMENTS"
-bucket_name = "nodewarden-attachments"
+bucket_name = "nodewarden-vault"
 
 [[migrations]]
 tag = "v1-notifications-hub"
